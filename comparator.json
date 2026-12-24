@@ -1,0 +1,18 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "XXZ.finite_response",
+    "XXZ.thermal_variance",
+    "XXZ.thermodynamic_limit",
+    "XXZ.transport_vanishes",
+    "XXZ.transport",
+    "XXZ.integrated_response",
+    "XXZ.transport_bounds"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

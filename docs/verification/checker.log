@@ -1,0 +1,42 @@
++    0.40s  Local external checker: con-ron --jobs=2 --verified
++    0.49s  WARNING: Sandbox disabled, this run is not trustworthy.
++    2.96s  Resolving dependencies
++    2.96s  Building Challenge
++   10.09s  ⚠ [6350/6352] Replayed Challenge
++   10.09s  warning: Challenge.lean:123:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:138:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:163:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:222:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:238:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:256:8: declaration uses `sorry`
++   10.09s  warning: Challenge.lean:266:8: declaration uses `sorry`
++   10.09s  Build completed successfully (6352 jobs).
++   42.11s  Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, XXZ.finite_response, XXZ.thermal_variance, XXZ.thermodynamic_limit, XXZ.transport_vanishes, XXZ.transport, XXZ.integrated_response, XXZ.transport_bounds, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
++   42.11s  Building Solution
++   50.04s  Build completed successfully (6946 jobs).
++  111.43s  Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, XXZ.finite_response, XXZ.thermal_variance, XXZ.thermodynamic_limit, XXZ.transport_vanishes, XXZ.transport, XXZ.integrated_response, XXZ.transport_bounds, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
++  111.43s  Running con-ron kernel on solution
++  113.54s  con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
++  156.19s  con-ron: accepted 61354 declarations (--verified)
++  156.52s  con-ron kernel accepts the solution
++  156.52s  Running Lean default kernel on solution
++  218.84s  Lean default kernel accepts the solution
++  218.84s  Your solution is okay!
++  218.89s        218.88 real       170.74 user        22.04 sys
++  218.89s            3208019968  maximum resident set size
++  218.89s                     0  average shared memory size
++  218.89s                     0  average unshared data size
++  218.89s                     0  average unshared stack size
++  218.89s               1224045  page reclaims
++  218.89s                304190  page faults
++  218.89s                     0  swaps
++  218.89s                     0  block input operations
++  218.89s                     0  block output operations
++  218.89s                     0  messages sent
++  218.89s                     0  messages received
++  218.89s                     0  signals received
++  218.89s                156085  voluntary context switches
++  218.89s                794847  involuntary context switches
++  218.89s              92645747  instructions retired
++  218.89s              50042672  cycles elapsed
++  218.89s               2359752  peak memory footprint

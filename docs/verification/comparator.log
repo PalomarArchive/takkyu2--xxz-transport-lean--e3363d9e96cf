@@ -1,0 +1,42 @@
+Local external checker: con-ron --jobs=2 --verified
+WARNING: Sandbox disabled, this run is not trustworthy.
+Resolving dependencies
+Building Challenge
+⚠ [6350/6352] Replayed Challenge
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:138:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:222:8: declaration uses `sorry`
+warning: Challenge.lean:238:8: declaration uses `sorry`
+warning: Challenge.lean:256:8: declaration uses `sorry`
+warning: Challenge.lean:266:8: declaration uses `sorry`
+Build completed successfully (6352 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, XXZ.finite_response, XXZ.thermal_variance, XXZ.thermodynamic_limit, XXZ.transport_vanishes, XXZ.transport, XXZ.integrated_response, XXZ.transport_bounds, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Challenge
+Building Solution
+Build completed successfully (6946 jobs).
+Exporting #[Quot, Quot.mk, Quot.lift, Quot.ind, XXZ.finite_response, XXZ.thermal_variance, XXZ.thermodynamic_limit, XXZ.transport_vanishes, XXZ.transport, XXZ.integrated_response, XXZ.transport_bounds, propext, Classical.choice, Quot.sound, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce, Nat, String, String.mk, Char, optParam, autoParam, semiOutParam, outParam] from Solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 61354 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+      218.88 real       170.74 user        22.04 sys
+          3208019968  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1224045  page reclaims
+              304190  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+              156085  voluntary context switches
+              794847  involuntary context switches
+            92645747  instructions retired
+            50042672  cycles elapsed
+             2359752  peak memory footprint

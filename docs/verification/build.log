@@ -1,0 +1,268 @@
+Package: 197 files, 1201000 bytes. Lean: 175 files, maximum 297 lines.
+Challenge: 297 lines, 14694 bytes. 7 statement slots, none in proof files.
+Solution: 171 modules, all reachable from Solution.
+Lean SHA256   5a0ef49ea6936c7ae440860abf16bc9e305aed41f4743875e5b6345efd0880e2
+Inputs SHA256 7d66a652380f9e34e28dcfc553adc34a637400e545628d5f450a58b988df27d6
+Up to 2 worker(s), one thread per Lean worker, PYTHONHASHSEED=0.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+All 9 pinned dependency trees clean. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+Build directory: .lake/verify-exkyvb9n
+Starting Challenge
+⚠ [6350/6352] Built Challenge (4.3s)
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:138:8: declaration uses `sorry`
+warning: Challenge.lean:163:8: declaration uses `sorry`
+warning: Challenge.lean:222:8: declaration uses `sorry`
+warning: Challenge.lean:238:8: declaration uses `sorry`
+warning: Challenge.lean:256:8: declaration uses `sorry`
+warning: Challenge.lean:266:8: declaration uses `sorry`
+Build completed successfully (6352 jobs).
+Completed Challenge in 12.16 s
+Starting Solution
+✔ [6603/6721] Built XXZ.Model (3.1s)
+✔ [6605/6721] Built XXZ.Continuity (3.0s)
+✔ [6606/6721] Built XXZ.Local (2.8s)
+✔ [6607/6721] Built XXZ.Disorder (2.7s)
+✔ [6611/6721] Built XXZ.Variational (2.0s)
+✔ [6612/6725] Built XXZ.Segments (3.4s)
+✔ [6613/6725] Built XXZ.Avoidance (3.7s)
+✔ [6617/6725] Built XXZ.Norms (5.0s)
+✔ [6618/6739] Built XXZ.Slices (3.6s)
+✔ [6621/6739] Built XXZ.Pinching (3.1s)
+✔ [6622/6739] Built XXZ.Hazards (3.6s)
+✔ [6625/6739] Built XXZ.Order (4.3s)
+✔ [6626/6739] Built XXZ.Packets (2.4s)
+✔ [6629/6739] Built XXZ.TraceBound (2.5s)
+✔ [6630/6739] Built XXZ.Imaginary (3.9s)
+✔ [6631/6745] Built XXZ.Charges (3.3s)
+✔ [6635/6745] Built XXZ.Pairing (2.5s)
+✔ [6636/6745] Built XXZ.Spread (3.6s)
+✔ [6637/6745] Built XXZ.Offsets (2.5s)
+✔ [6641/6751] Built XXZ.Contract (4.3s)
+✔ [6642/6751] Built XXZ.Block (5.4s)
+✔ [6643/6751] Built XXZ.Tiles (4.1s)
+✔ [6647/6757] Built XXZ.Sliding (2.9s)
+✔ [6649/6757] Built XXZ.Restore (3.7s)
+✔ [6650/6757] Built XXZ.Leak (5.0s)
+✔ [6651/6763] Built XXZ.Covariance (3.1s)
+✔ [6652/6763] Built XXZ.Drawing (3.7s)
+✔ [6657/6787] Built XXZ.Runs (4.0s)
+✔ [6659/6787] Built XXZ.Optics (3.2s)
+✔ [6660/6787] Built XXZ.Layers (3.1s)
+✔ [6661/6787] Built XXZ.Mixing (5.5s)
+✔ [6664/6787] Built XXZ.Clustering (3.5s)
+✔ [6666/6787] Built XXZ.Postage (5.8s)
+✔ [6668/6787] Built XXZ.Weights (4.3s)
+✔ [6671/6787] Built XXZ.Scale (3.3s)
+✔ [6672/6811] Built XXZ.Shells (3.3s)
+✔ [6675/6811] Built XXZ.Catalogue (2.6s)
+✔ [6676/6811] Built XXZ.TrialCost (2.4s)
+✔ [6679/6811] Built XXZ.Laplace (2.6s)
+✔ [6680/6811] Built XXZ.Target (2.4s)
+✔ [6683/6873] Built XXZ.Selection (2.8s)
+✔ [6685/6897] Built XXZ.Expense (2.9s)
+✔ [6687/6897] Built XXZ.Edges (3.2s)
+✔ [6689/6897] Built XXZ.BulkBound (3.1s)
+✔ [6691/6897] Built XXZ.Allocation (3.1s)
+✔ [6693/6897] Built XXZ.Thermal (5.0s)
+✔ [6695/6897] Built XXZ.Compression (4.4s)
+✔ [6698/6946] Built XXZ.Sever (3.5s)
+✔ [6700/6946] Built XXZ.Ledger (2.7s)
+✔ [6702/6946] Built XXZ.Boundary (3.3s)
+✔ [6704/6946] Built XXZ.Aggregate (2.8s)
+✔ [6706/6946] Built XXZ.Evolution (2.9s)
+✔ [6708/6946] Built XXZ.Promotion (3.3s)
+✔ [6710/6946] Built XXZ.Moments (2.8s)
+✔ [6712/6946] Built XXZ.Units (2.6s)
+✔ [6714/6946] Built XXZ.Tails (2.8s)
+✔ [6716/6946] Built XXZ.Glue (2.2s)
+✔ [6718/6946] Built XXZ.Embedding (3.9s)
+✔ [6720/6946] Built XXZ.Inheritance (2.5s)
+✔ [6722/6946] Built XXZ.Sampling (2.3s)
+✔ [6724/6946] Built XXZ.Parents (2.7s)
+✔ [6726/6946] Built XXZ.DiagonalAverage (3.8s)
+✔ [6728/6946] Built XXZ.Sensitivities (2.8s)
+✔ [6730/6946] Built XXZ.Distances (2.6s)
+✔ [6732/6946] Built XXZ.Cutoff (3.9s)
+✔ [6734/6946] Built XXZ.Thermodynamic (3.4s)
+✔ [6736/6946] Built XXZ.Differences (3.3s)
+✔ [6738/6946] Built XXZ.Rectangles (3.3s)
+✔ [6740/6946] Built XXZ.Resolution (2.6s)
+✔ [6742/6946] Built XXZ.Padding (2.8s)
+✔ [6744/6946] Built XXZ.Atoms (2.6s)
+✔ [6746/6946] Built XXZ.FieldGaps (2.5s)
+✔ [6748/6946] Built XXZ.Perturbations (2.5s)
+✔ [6750/6946] Built XXZ.FarTerms (2.7s)
+✔ [6752/6946] Built XXZ.Schedules (2.9s)
+✔ [6754/6946] Built XXZ.Profiles (4.7s)
+✔ [6756/6946] Built XXZ.Sources (3.3s)
+✔ [6758/6946] Built XXZ.Inverses (2.9s)
+✔ [6760/6946] Built XXZ.Dressing (3.3s)
+✔ [6762/6946] Built XXZ.Reflection (3.1s)
+✔ [6764/6946] Built XXZ.Stage (2.8s)
+✔ [6766/6946] Built XXZ.Products (2.9s)
+✔ [6768/6946] Built XXZ.Polynomial (3.5s)
+✔ [6770/6946] Built XXZ.PointSums (3.5s)
+✔ [6772/6946] Built XXZ.Contacts (3.8s)
+✔ [6774/6946] Built XXZ.PaddedMass (4.2s)
+✔ [6776/6946] Built XXZ.InverseMass (3.2s)
+✔ [6778/6946] Built XXZ.Allowance (2.9s)
+✔ [6780/6946] Built XXZ.IterationMass (3.2s)
+✔ [6782/6946] Built XXZ.Update (2.7s)
+✔ [6784/6946] Built XXZ.Conjugation (3.1s)
+✔ [6786/6946] Built XXZ.Remainder (3.5s)
+✔ [6788/6946] Built XXZ.BasisTerms (2.4s)
+✔ [6790/6946] Built XXZ.Initial (3.1s)
+✔ [6792/6946] Built XXZ.Pulses (2.8s)
+✔ [6794/6946] Built XXZ.Travel (2.6s)
+✔ [6796/6946] Built XXZ.Comparison (3.3s)
+✔ [6798/6946] Built XXZ.Crossing (3.6s)
+✔ [6800/6946] Built XXZ.Confinement (2.3s)
+✔ [6802/6946] Built XXZ.QuasiLocal (2.6s)
+✔ [6804/6946] Built XXZ.Extension (4.8s)
+✔ [6806/6946] Built XXZ.Translate (3.2s)
+✔ [6808/6946] Built XXZ.Driver (2.6s)
+✔ [6810/6946] Built XXZ.FiniteStages (2.3s)
+✔ [6812/6946] Built XXZ.Frequent (2.3s)
+✔ [6814/6946] Built XXZ.LimitBox (2.4s)
+✔ [6816/6946] Built XXZ.Normalize (2.3s)
+✔ [6818/6946] Built XXZ.Physical (2.2s)
+✔ [6820/6946] Built XXZ.Band (2.9s)
+✔ [6822/6946] Built XXZ.Harvest (3.6s)
+✔ [6824/6946] Built XXZ.Resonances (3.8s)
+✔ [6826/6946] Built XXZ.Cyclicity (3.1s)
+✔ [6828/6946] Built XXZ.Modes (3.0s)
+✔ [6830/6946] Built XXZ.PolarBlocks (3.1s)
+✔ [6832/6946] Built XXZ.Isolation (2.4s)
+✔ [6834/6946] Built XXZ.LorentzTest (3.7s)
+✔ [6836/6946] Built XXZ.Listener (3.1s)
+✔ [6838/6946] Built XXZ.Response (2.7s)
+✔ [6840/6946] Built XXZ.Vacuum (2.5s)
+✔ [6842/6946] Built XXZ.GroundCost (3.4s)
+✔ [6844/6946] Built XXZ.Population (2.3s)
+✔ [6846/6946] Built XXZ.Screen (2.7s)
+✔ [6848/6946] Built XXZ.Chamber (3.3s)
+✔ [6850/6946] Built XXZ.Seal (2.8s)
+✔ [6852/6946] Built XXZ.Pulse (3.2s)
+✔ [6854/6946] Built XXZ.Magnon (2.7s)
+✔ [6856/6946] Built XXZ.Packet (2.8s)
+✔ [6858/6946] Built XXZ.Activity (3.5s)
+✔ [6859/6946] Built XXZ.Jacobi (2.0s)
+✔ [6862/6946] Built XXZ.Dipole (2.5s)
+✔ [6863/6946] Built XXZ.Dirichlet (3.7s)
+✔ [6866/6946] Built XXZ.Sew (3.4s)
+✔ [6867/6946] Built XXZ.Green (4.4s)
+✔ [6870/6946] Built XXZ.Emission (3.1s)
+✔ [6871/6946] Built XXZ.Transfer (2.9s)
+✔ [6874/6946] Built XXZ.Margin (3.0s)
+✔ [6875/6946] Built XXZ.Doublet (3.5s)
+✔ [6878/6946] Built XXZ.PanelError (3.5s)
+✔ [6879/6946] Built XXZ.Branches (4.1s)
+✔ [6882/6946] Built XXZ.Signal (4.5s)
+✔ [6884/6946] Built XXZ.Spacing (4.8s)
+✔ [6886/6946] Built XXZ.Tuned (3.8s)
+✔ [6888/6946] Built XXZ.Vectors (3.6s)
+✔ [6890/6946] Built XXZ.Radial (3.6s)
+✔ [6892/6946] Built XXZ.Shapes (3.6s)
+✔ [6894/6946] Built XXZ.Overlap (3.3s)
+✔ [6896/6946] Built XXZ.PairProfile (3.3s)
+✔ [6898/6946] Built XXZ.PairInterval (2.7s)
+✔ [6900/6946] Built XXZ.Observed (2.6s)
+✔ [6902/6946] Built XXZ.Conditioned (2.7s)
+✔ [6904/6946] Built XXZ.GuardLayout (3.4s)
+✔ [6906/6946] Built XXZ.Resample (2.7s)
+✔ [6908/6946] Built XXZ.Chance (2.6s)
+✔ [6910/6946] Built XXZ.Gauge (3.7s)
+✔ [6912/6946] Built XXZ.PreparedSlot (3.4s)
+✔ [6914/6946] Built XXZ.Occurrence (3.3s)
+✔ [6916/6946] Built XXZ.LengthChoice (3.8s)
+✔ [6918/6946] Built XXZ.DepthEstimates (2.8s)
+✔ [6920/6946] Built XXZ.Rates (2.8s)
+✔ [6922/6946] Built XXZ.NoiseBound (2.3s)
+✔ [6924/6946] Built XXZ.LeakCost (2.5s)
+✔ [6926/6946] Built XXZ.Feasible (2.4s)
+✔ [6928/6946] Built XXZ.TemperatureCosts (2.9s)
+✔ [6930/6946] Built XXZ.UniformSlot (2.7s)
+✔ [6932/6946] Built XXZ.Absorption (2.0s)
+✔ [6934/6946] Built XXZ.MatchedPair (2.7s)
+✔ [6936/6946] Built XXZ.SymmetricBands (2.5s)
+✔ [6938/6946] Built XXZ.Gapless (2.6s)
+✔ [6940/6946] Built XXZ.TimeWindow (2.5s)
+✔ [6942/6946] Built XXZ.Einstein (2.4s)
+✔ [6944/6946] Built Solution (2.1s)
+Build completed successfully (6946 jobs).
+Completed Solution in 551.71 s
+--- Axioms.lean ---
+'XXZ.finite_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.thermal_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.transport_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.integrated_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XXZ.transport_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- .lake/verify-exkyvb9n/Restated.lean ---
+'Restated.finite_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.thermal_variance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.thermodynamic_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.transport_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.integrated_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Restated.transport_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+--- scripts/Downstream.lean ---
+'_private.scripts.Downstream.0.DownstreamCheck.origin_window_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.scripts.Downstream.0.DownstreamCheck.arbitrary_exponent_lower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.scripts.Downstream.0.DownstreamCheck.pure_spin_and_energy_insulating' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+--- scripts/finite_checks.py ---
+L=2 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/16
+L=2 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/2304
+L=2 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/36
+L=3 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/12
+L=3 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=8107/338688
+L=3 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=29779/529200
+L=4 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=3/32
+L=4 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=99703/2822400
+L=4 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=611111/8820000
+variational_scalar_equality: ok
+strong_exponent_at_4096: b=1792, s_lower=10680318/5340161 > 199/100
+Checked 7 public targets, 7 independent restatements, downstream corollaries, and exact finite-chain arithmetic.
+Starting module, declaration and interface audit
+Checked module inventory for all 171 solution modules.
+Recorded dependencies for 63627 declarations, including external libraries.
+Solution checked 5070 entries (5066 distinct names), including 3910 theorem and 962 definition entries.
+Challenge model checked 59 entries (59 distinct names), including 17 theorem and 42 definition entries.
+7 independent statement placeholders, outside the solution.
+48 model declarations match, including their definition bodies.
+Verified types and dependencies for all 7 comparison targets.
+Local interface check only. No export or kernel replay.
+Completed module, declaration and interface audit in 19.16 s
+Package: 197 files, 1201000 bytes. Lean: 175 files, maximum 297 lines.
+Challenge: 297 lines, 14694 bytes. 7 statement slots, none in proof files.
+Solution: 171 modules, all reachable from Solution.
+Lean SHA256   5a0ef49ea6936c7ae440860abf16bc9e305aed41f4743875e5b6345efd0880e2
+Inputs SHA256 7d66a652380f9e34e28dcfc553adc34a637400e545628d5f450a58b988df27d6
+All local Lean checks passed in 600.35 s.
+      600.70 real       309.03 user       201.78 sys
+          3239477248  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+            26491330  page reclaims
+               69004  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+               97433  voluntary context switches
+             3530682  involuntary context switches
+          3124422122  instructions retired
+          1230144072  cycles elapsed
+            15417848  peak memory footprint

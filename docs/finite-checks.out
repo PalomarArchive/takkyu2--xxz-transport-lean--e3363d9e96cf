@@ -1,0 +1,11 @@
+L=2 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/16
+L=2 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/2304
+L=2 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/36
+L=3 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=1/12
+L=3 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=8107/338688
+L=3 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=29779/529200
+L=4 spin: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=3/32
+L=4 energy: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=99703/2822400
+L=4 mixed: swap=pauli, current_end=0, polarization=ok, skew=ok, beta0_mass=611111/8820000
+variational_scalar_equality: ok
+strong_exponent_at_4096: b=1792, s_lower=10680318/5340161 > 199/100

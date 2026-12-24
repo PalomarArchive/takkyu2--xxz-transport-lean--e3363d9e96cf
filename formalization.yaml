@@ -1,0 +1,310 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Vanishing DC Spin and Energy Transport with Gapless Absorption in the Strongly Disordered One-Dimensional XXZ Chain",
+    "description": "We study the open one-dimensional spin-1/2 XXZ chain H_L = ∑_{x=0}^{L-2} [J (S_x^x S_{x+1}^x + S_x^y S_{x+1}^y) + Δ S_x^z S_{x+1}^z] + ∑_{x=0}^{L-1} h_x S_x^z with independent random longitudinal fields h_x distributed uniformly on [-W, W], in the full Gibbs trace over all magnetization sectors (including the normalized trace at infinite temperature β = 0). For every finite chain we establish exact boundary-current, polarization, centered variational Lorentz, and time-integrated Hermitian current identities (finite_response and integrated_response), prove a volume- and block-size-independent thermal variance bound for sums of local block operators uniformly over β ∈ [0, B] and |h_x| ≤ W (thermal_variance, for any W ≥ 0 and B ≥ 0), and construct a common probability-one deterministic thermodynamic limit N and M of the per-site symmetrized spectral measure N_L and Kubo–Mori optical measure dM_L(e) = [tanh(β e / 2) / (β e / 2)] dN_L(e) (evaluating to 1 at β e / 2 = 0) together with all bilateral exponential moments of N_L simultaneously for all finite β ≥ 0 and all real spin-energy probe coefficients (u, v) (thermodynamic_limit, for any W > 0). Assuming J Δ ≠ 0 and W ≥ g exp(4096) with g = |J|/2 + |Δ|/4, we set λ = log(W / g), a = exp(-λ / 512), b = 7 λ / 16, κ = 2 a / (a + b), and s = 2 - 2 κ > 1.99, and prove on a single probability-one event that the limiting family N also captures weak convergence of the rescaled optical measures and fixed-time integrated-current mean squares for every T ∈ ℝ, while obeying strong low-frequency suppression and simultaneous gapless absorption. Writing F_μ(y) = ∫ [y² / (e² + y²)] dμ(e) and V_μ(T) = ∫ [T sinc(T e / 2)]² dμ(e), for every finite B ≥ 0 there exists C_B > 0 such that F_N(y), F_M(y), and (1/2) M([-y, y]) are all bounded above by C_B y^s (1 - log y)^(2 + κ) uniformly over 0 ≤ β ≤ B, u² + v² = 1, and 0 < y ≤ 1/2 (transport_vanishes). Consequently, both N and M have zero Drude weight (μ({0}) = 0), vanishing central band average (μ([-y, y]) / y → 0), vanishing Abel DC limit (∫ [y / (e² + y²)] dμ(e) → 0), and—via V_M(T) ≤ V_N(T) ≤ 5 T² F_N(1 / T) for T > 0—vanishing Einstein ratios V_N(T) / T → 0 and V_M(T) / T → 0 as T → ∞ after the thermodynamic limit. Simultaneously, for the same limiting family under the rescaled probe u J^s / W + v J^e / W² (u² + v² = 1) pushed forward by e ↦ e / W, there exists a temperature-independent threshold z ∈ (0, 1] such that for every finite B ≥ 0 there exists c_B > 0 satisfying M_scaled((x - w, x + w)) ≥ c_B w^(1 + 32.5 / λ) (x² + w²) uniformly for all 0 ≤ β ≤ B, all u² + v² = 1, all |x| ≤ z, and all 0 < w ≤ z (including windows crossing zero), together with [-z, z] ⊆ supp M_scaled and Insulating M_scaled (transport_bounds), as well as a temperature-independent threshold x₀ > 0 and constants c_β > 0 giving the positive-frequency resonant-pair bound c_β w^(1 + 33 / λ) x^(2 + 2 / λ) (log(1 / x))² for 0 < x < x₀ and 0 < w ≤ x / 4 (transport). All seven comparison targets in XXZ are proved from first principles in Lean 4.36.0 using only Lean's three standard axioms and have been locally verified with both Lean's default kernel and con-ron.",
+    "authors": [
+      {
+        "name": "Kou Misaki",
+        "github": "takkyu2",
+        "orcid": "0009-0002-7439-7066"
+      }
+    ],
+    "responsible_maintainers": [
+      "Kou Misaki"
+    ],
+    "license": "Apache-2.0"
+  },
+  "repository": {
+    "role": "substantive-development"
+  },
+  "sources": [
+    {
+      "title": "Vanishing DC Spin and Energy Transport with Gapless Absorption in the Strongly Disordered One-Dimensional XXZ Chain",
+      "authors": [
+        {
+          "name": "Kou Misaki",
+          "github": "takkyu2",
+          "orcid": "0009-0002-7439-7066"
+        }
+      ],
+      "type": "original-proof",
+      "relationship": "other",
+      "note": "Self-contained formal proof of vanishing spin and energy transport, vanishing Einstein ratios, and simultaneous gapless two-sided optical absorption in the strongly disordered one-dimensional spin-1/2 XXZ chain with independent uniform fields on [-W, W]. The proof establishes finite-box continuity and variational Lorentz bounds, finite-temperature Gibbs clustering and uniform block-operator variance bounds without partial traces, simultaneous almost-sure thermodynamic limits via bilateral Laplace transforms and compact uniform strong laws, unconditional frequency-ordered quasi-local block diagonalization with tree-coded resonance avoidance (without assuming level-spacing hypotheses or infinite-volume localization), waiting-time trial polarizations yielding an explicit low-frequency Lorentz exponent strictly exceeding 1.99, two-well localized one-spin-wave resonant-pair constructions with reciprocal-Lorentz spectral detection yielding temperature-uniform two-sided interval lower bounds and full support on [-z, z], and exact finite-volume and thermodynamic time-integrated current identities. The complete mathematical roadmap is documented in docs/Proof.md."
+    },
+    {
+      "title": "Statistical-Mechanical Theory of Irreversible Processes. I. General Theory and Simple Applications to Magnetic and Conduction Problems",
+      "authors": [
+        "Ryogo Kubo"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1143/JPSJ.12.570",
+      "location": "Journal of the Physical Society of Japan 12, 570–586 (1957)",
+      "note": "Foundational linear-response formulation of optical conductivity and the Kubo–Mori canonical correlation kernel. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Conduction in non-crystalline systems",
+      "authors": [
+        "N. F. Mott"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1080/14786436808223200",
+      "location": "Philosophical Magazine 17, 1259–1268 (1968)",
+      "note": "Foundational two-site resonant-pair picture of low-frequency AC absorption in localized insulators, motivating the positive-frequency lower bound constructed here in the interacting chain. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Gibbs states of a one dimensional quantum lattice",
+      "authors": [
+        "Huzihiro Araki"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/BF01645134",
+      "location": "Communications in Mathematical Physics 14, 120–157 (1969)",
+      "note": "Background on finite-temperature clustering and Gibbs states of one-dimensional quantum spin chains. Here finite-temperature clustering and block-variance bounds are proved directly from scratch in XXZ/Thermal.lean without assuming external clustering theorems."
+    },
+    {
+      "title": "Metal–insulator transition in a weakly interacting many-electron system with localized single-particle states",
+      "authors": [
+        "D. M. Basko",
+        "I. L. Aleiner",
+        "B. L. Altshuler"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1016/j.aop.2005.11.014",
+      "location": "Annals of Physics 321, 1126–1205 (2006)",
+      "note": "Foundational physical theory of vanishing finite-temperature transport in strongly disordered interacting quantum systems. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Low-frequency conductivity in many-body localized systems",
+      "authors": [
+        "Sarang Gopalakrishnan",
+        "Markus Müller",
+        "Vedika Khemani",
+        "Michael Knap",
+        "Eugene Demler",
+        "David A. Huse"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.92.104202",
+      "location": "Physical Review B 92, 104202 (2015)",
+      "note": "Physical context on low-frequency AC conductivity and resonant two-level pairs in many-body localized spin chains. No theorem from this paper is assumed."
+    },
+    {
+      "title": "On Many-Body Localization for Quantum Spin Chains",
+      "authors": [
+        "John Z. Imbrie"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1007/s10955-016-1508-x",
+      "location": "Journal of Statistical Physics 163, 998–1048 (2016)",
+      "note": "Background on iterative quasi-local diagonalization in disordered 1D spin chains under a limited level-attraction (LLA) assumption. Here no LLA or infinite-volume localization hypothesis is assumed."
+    },
+    {
+      "title": "Stability and instability towards delocalization in many-body localization systems",
+      "authors": [
+        "Wojciech De Roeck",
+        "François Huveneers"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/PhysRevB.95.155129",
+      "location": "Physical Review B 95, 155129 (2017)",
+      "note": "Physical context on thermal-inclusion (avalanche) instability arguments in disordered interacting chains. No thermalization or bath matrix-element hypothesis enters the proofs here."
+    },
+    {
+      "title": "Colloquium: Many-body localization, thermalization, and entanglement",
+      "authors": [
+        "Dmitry A. Abanin",
+        "Ehud Altman",
+        "Immanuel Bloch",
+        "Maksym Serbyn"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://doi.org/10.1103/RevModPhys.91.021001",
+      "location": "Reviews of Modern Physics 91, 021001 (2019)",
+      "note": "General review of disordered interacting spin chains, transport, and local integrals of motion. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Rigorous and simple results on very slow thermalization, or quasi-localization, of the disordered quantum chain",
+      "authors": [
+        "Wojciech De Roeck",
+        "François Huveneers",
+        "Branko Meeus",
+        "Oskar A. Prośniak"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/2308.08462",
+      "location": "arXiv:2308.08462 (2023)",
+      "note": "Background on rigorous approximate conservation laws and slow relaxation in disordered quantum spin chains. No theorem from this paper is assumed."
+    },
+    {
+      "title": "Absence of Normal Heat Conduction in Strongly Disordered Interacting Quantum Chains",
+      "authors": [
+        "Wojciech De Roeck",
+        "Lydia Giacomin",
+        "François Huveneers",
+        "Oskar Prośniak"
+      ],
+      "type": "paper",
+      "relationship": "background",
+      "id": "https://arxiv.org/abs/2408.04338v2",
+      "location": "arXiv:2408.04338v2 (2025)",
+      "note": "Methodological background on finite-box diagonalization and absence of normal heat conduction in strongly disordered interacting chains. Here the finite-box diagonalization, simultaneous thermodynamic-limit-first spin and energy transport vanishing (Drude, central-band, Abel, and Einstein limits), and gapless two-sided absorption with full support on [-z, z] for the exact same limiting optical measure are all proved directly from scratch without invoking external theorems from this preprint."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/takkyu2/cubic-bose-hubbard-bec-lean/tree/7a1e0cbc6633c42036516b65c4211b0ca1f0aad2",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 Lean 4.36.0 repository sharing the same Lean/Mathlib pins and motivating the initial local declaration audit. No proof or model module is shared or imported."
+    },
+    {
+      "id": "https://github.com/takkyu2/mott-cycles-3d-lean/tree/6fdd5b723a6f2a2f15a1ea8d6d18314da8f6f30f",
+      "relationship": "adapts",
+      "note": "Companion Apache-2.0 Lean 4.36.0 repository from which the standalone verification harness structure (scripts/Interface.lean, scripts/check.py, scripts/verify.sh, scripts/compare.sh) is adapted. No proof or model module is shared or imported."
+    }
+  ],
+  "classification": {
+    "arxiv": [
+      "math-ph",
+      "cond-mat.dis-nn",
+      "cond-mat.stat-mech"
+    ],
+    "msc2020": [
+      "82B10",
+      "82B44"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "framework": "OpenAI Codex",
+        "tool_setup": "OpenAI Codex with Lean 4.36.0 and Mathlib v4.36.0. The agent designed and implemented the formal proofs, verification scripts, and documentation.",
+        "prompting_notes": "The author supplied the microscopic disordered open spin-1/2 XXZ chain model, bulk spin and energy transport vanishing, Einstein ratio vanishing, and gapless absorption targets, analytical proof ingredients, and verification constraints (zero sorryAx in proofs, standard three axioms only, and dual-kernel comparison via Lean and con-ron)."
+      }
+    ]
+  },
+  "status": {
+    "scope": "All seven comparison targets listed in comparator.json (in Solution.lean) and their complete 171-module proof dependency closure are proved, with no proof module importing Challenge.lean. Each of the seven independent theorem declarations in Challenge.lean contains one intentional sorry placeholder; these seven placeholders are excluded from the proof sorry counts.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "main_results": [
+      {
+        "declaration": "XXZ.finite_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.thermal_variance",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.thermodynamic_limit",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.transport_vanishes",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.transport",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.integrated_response",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      },
+      {
+        "declaration": "XXZ.transport_bounds",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "fidelity": {
+    "divergences": "Chain sites are indexed from 0 to L - 1 with open boundary conditions, and link L J Δ k evaluates to 0 outside 0 < k < L. In finite_response and integrated_response, L ranges over all natural numbers (at L = 0, Config 0 has cardinality 1 and both sides vanish trivially under Lean's / 0 = 0 convention, while every L ≥ 1 gives the genuine per-site identity), and T in integrated_response ranges over all real numbers. In thermal_variance, 0 < m is hypothesized and the enlarged block support {x | i * m ≤ x + 1 ∧ x ≤ i * m + m} uses natural-number addition rather than truncated subtraction (yielding {0, ..., m} at i = 0). Real skew-symmetric current matrices carry the standard factor of i when interpreted as Hermitian physical currents, and XXZ.integrated_response verifies directly that the time-integrated Hermitian current in the energy eigenbasis agrees with the real spectral measure. The Gibbs denominator ∑ exp(-β E_i) is strictly positive because Config L has cardinality 2^L ≥ 1; the Gibbs state is the full trace over all magnetization sectors (reducing to the normalized trace at β = 0), and the Kubo–Mori weight km β e = tanh(β e / 2) / (β e / 2) explicitly evaluates to 1 at β e / 2 = 0 and omits the trivial temperature prefactor β. Likewise timeKernel T e = (T * Real.sinc (T * e / 2))² uses Mathlib's Real.sinc 0 = 1 so timeKernel T 0 = T². The single-site law fieldLaw W = cond volume (Set.Icc (-W) W) is used under 0 < W (hypothesized in thermodynamic_limit and deduced, together with IsProbabilityMeasure (disorder W) and log(W / coupling J Δ) ≥ 4096, in transport_bounds from J * Δ ≠ 0 and coupling J Δ * exp 4096 ≤ W). All transport and Einstein limits are taken in the thermodynamic-limit-first order (L → ∞ before y → 0 or T → ∞). In the rescaled optical measure XXZ.scaled, β remains in physical units, so the dimensionless inverse temperature is β W. The disorder threshold W ≥ g exp(4096) is a conservative sufficient condition rather than an estimate of any phase boundary. In XXZ.Lower, the signature existentially quantifies x₀ > 0 without stating x₀ ≤ 1 (the proof constructs x₀ ≤ 1 / 10000 < 1, and XXZ.transport_bounds explicitly proves 0 < z ≤ 1 for the temperature-uniform two-sided bound covering all |x| ≤ z and 0 < w ≤ z including windows crossing zero). Auxiliary corollaries in scripts/Downstream.lean and exact finite-chain arithmetic checks in scripts/finite_checks.py lie outside comparator.json. No claim is made at zero temperature (β = ∞), nor for pointwise optical conductivity, absolute continuity of the spectral measure, an exact Mott low-frequency exponent, a transition threshold, persistent local memory, or complete local integrals of motion."
+  },
+  "review": {
+    "status": "self-assessed",
+    "notes": "Verified locally on macOS via scripts/verify.sh (a single clean build of Challenge plus Solution and its 170 imported XXZ/ modules—172 modules total—with full declaration, axiom, 7-theorem independent restatement, downstream corollary, exact finite-chain arithmetic, and interface audits), scripts/compare.sh (Lake Comparator with both Lean's default kernel and con-ron --jobs=2 --verified), and PalomarSubmission static validation. These checks constitute a local self-assessment and do not constitute independent peer review. See docs/Verification.md for the protocol and measured records."
+  },
+  "alignment": {
+    "targets": [
+      "XXZ.finite_response",
+      "XXZ.thermal_variance",
+      "XXZ.thermodynamic_limit",
+      "XXZ.transport_vanishes",
+      "XXZ.transport",
+      "XXZ.integrated_response",
+      "XXZ.transport_bounds"
+    ]
+  }
+}
